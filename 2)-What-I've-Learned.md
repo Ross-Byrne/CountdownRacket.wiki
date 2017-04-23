@@ -1,4 +1,3 @@
-# What I've Learned
 
 I've learned a lot from completing this project but I'll outline the two main take homes for me after finishing the project.
 
