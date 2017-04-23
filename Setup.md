@@ -1,4 +1,3 @@
-# Setup
 
 ## Installing Racket
 The first thing that is required, is to have Racket installed. Information on how to do this, can be found [here](https://download.racket-lang.org/).
