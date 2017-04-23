@@ -1,4 +1,3 @@
-# Detailed Outline of How The Program Works
 
 The main function for the solution is called __solvecount__ and can be found at the bottom of the racket file __main.rkt__.
 
